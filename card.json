@@ -1,0 +1,64 @@
+[
+    {
+        "id":1 ,
+        "image":"https://www.pinterest.com/pin/4785143351047516/",
+        "title":"Hot dog",
+        "dis":"Good for me",
+        "price":"3$"
+
+    },
+
+    {
+        "id":2 ,
+        "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQow0joyN7ftFbWz6xgDTUx8tSCmZjfKBd6bw&s",
+        "title":"Burger",
+        "dis":"Good for me",
+        "price":"5$"
+
+    },
+
+    {
+        "id":3 ,
+        "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0GjV23Hp7EuNxb5hqV1oyWlKjpuvNuTbfcQ&s",
+        "title":"Omolatte",
+        "dis":"Good for me",
+        "price":"3$"
+
+    },
+    
+    {
+        "id":4 ,
+        "image":"https://i.pinimg.com/1200x/56/b9/b6/56b9b6071a9e9b0b519554fa5eafcf9e.jpg",
+        "title":"Ahmok",
+        "dis":"Good for me",
+        "price":"3$"
+
+    },
+    
+    {
+        "id":5 ,
+        "image":"https://i.pinimg.com/1200x/3e/f7/de/3ef7defb0ea932a2118349e4eb01c942.jpg",
+        "title":"Nom Banh chok",
+        "dis":"Good for me",
+        "price":"3$"
+
+    },
+    
+    {
+        "id":6 ,
+        "image":"https://i.pinimg.com/736x/b6/94/0e/b6940e530fa87fdf8f4e9cdf5ccafc36.jpg",
+        "title":"Pizza",
+        "dis":"Good for me",
+        "price":"3$"
+
+    },
+    
+    {
+        "id":7 ,
+        "image":"Lemon Tea",
+        "title":"Lemon tea",
+        "dis":"Good for me",
+        "price":"3$"
+
+    }
+]
